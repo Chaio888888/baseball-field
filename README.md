@@ -1,3 +1,11 @@
+# 棒球球場 V1.3
+獨立公開教育原型：https://chaio888888.github.io/baseball-field/
+- [V1.3 球心定位、七段跟隨視窗與追蹤](https://chaio888888.github.io/baseball-field/camera-v1.3.html) · [學生 MD](STUDENT-v1.3.md)
+- [V1.2 自動候選測速](https://chaio888888.github.io/baseball-field/v1.2.html) · [學生 MD](STUDENT-v1.2.md)
+- [V1.1 人工測速](https://chaio888888.github.io/baseball-field/v1.1.html) · [學生 MD](STUDENT-v1.1.md)
+- [V1.0 模擬](https://chaio888888.github.io/baseball-field/v1.0.html) · [學生 MD](STUDENT.md)
+
+V1.3 先確認候選球心才追蹤；電子跟隨視窗、可控鏡頭對焦與變焦取決於手機/API。無真實三維景深或雷達驗收。影片本機暫存，請下載原片。Node 合成測試：`node seed-test-v1.3.cjs`。
 # 棒球球場 V1.2
 獨立公開教學測試，不與金門專案共用。公開入口：https://chaio888888.github.io/baseball-field/
 - [V1.2 手機鏡頭、候選追蹤及區間測速](https://chaio888888.github.io/baseball-field/camera-v1.2.html) · [學生開發 MD](STUDENT-v1.2.md)
